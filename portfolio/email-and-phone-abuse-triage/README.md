@@ -22,11 +22,21 @@ These cases document real-world abuse triage and reporting. The evidence is summ
 - **Analysis.** The displayed caller ID supported matching the call log to the report. Caller identity and the origin of the calls remained unverified.
 - **Outcome.** The UK mobile provider confirmed receipt via its nuisance-call reporting channel. The evidence available at closeout established acknowledgement only.
 
-## Analyst workflow
+## How I analysed the evidence and filed reports
 
-1. Preserve the original evidence privately and extract relevant indicators.
-2. Correlate authentication, message content and reputation results at the correct scope.
-3. Choose the reporting channel by evidence type and jurisdiction. Report only the facts needed for review.
-4. Track a submission, acknowledgement, investigation outcome and remediation as distinct events.
+1. **Extracted evidence.** I used Gmail's original-message view and iCloud Mail to compare the displayed sender with authentication results, mail routing and the links embedded in each message. For the calls, I compared the call log with the reported time, duration and opt-out attempt. Caller ID alone did not establish who placed the call.
+2. **Checked the right indicators.** I checked exact URL reputation where possible and recorded when a result covered only a domain or homepage. I compared the age and scope of VirusTotal results with Malwarebytes and Bitdefender. I kept unknown verdicts and old scans visible in the assessment.
+3. **Completed official forms with AI assistance.** I selected a form based on the evidence and the provider's remit. For the bulk-email case, I entered the three page URLs and selected **Email** as the source in the NCSC form, used Netcraft's bulk URL form, selected **Spam** in Spamhaus and **Spam Email URLs** in McAfee, and used the ICO's unsolicited-email form. The university support ticket asked its IT team to review possible account misuse. Each description included only facts relevant to that recipient.
+4. **Verified disposition.** I recorded a submission as confirmed only when the receiving service showed an acknowledgement or issued a receipt. A form awaiting human verification or contact details stayed pending.
 
-Tools used in these investigations included Gmail's original-message view, iCloud Mail, VirusTotal, Malwarebytes and Bitdefender. Public material contains no original headers, account addresses, caller numbers, suspicious URLs, ticket references or screenshots. The confirmations document receipt for review. They do not establish takedown, sender attribution or that further contact ceased.
+## Reporting coverage
+
+The workflow used a planning target of 33 candidate platforms. Applicability depended on the evidence, jurisdiction and each form's accepted report types.
+
+| Case | Documented reporting outcome |
+|---|---|
+| MyChart-themed email | NCSC and Netcraft acknowledged the web reports. Apple acknowledged a separately forwarded email report. |
+| Bulk email using hosted pages | Seven organisations confirmed receipt. NCSC and Netcraft each received a report covering all three links. Spamhaus, Malwarebytes and McAfee confirmed submissions for the individual links. ICO and the sending organisation's helpdesk separately acknowledged the email reports. ESET and Norton forms were prepared, pending completion. |
+| Repeated automated calls | The UK mobile provider acknowledged receipt via its nuisance-call reporting channel. |
+
+Public material omits original headers, email addresses, phone numbers, suspicious URLs, private ticket references and screenshots. A receipt records delivery for review. Takedown, operator attribution and whether further contact ceased remain unverified.

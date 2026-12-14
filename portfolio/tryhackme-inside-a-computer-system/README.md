@@ -1,31 +1,40 @@
-# TryHackMe — Inside a Computer System
+# TryHackMe — Inside a Computer | Cold Boot
 
-**Ammar Zmezm | Computer Fundamentals | 14 December 2026**
+**Ammar Zmezm | Computer Fundamentals & Digital Forensics Foundations | 14 December 2026**
 
-## Completion evidence
+## Objective
+Reconstruct a dismantled workstation in a guided forensic simulation (case CB-0047), select the correct hardware, observe the boot sequence and recover and hand over the simulated evidence.
 
-The supplied TryHackMe congratulations screen confirms room completion. It displays **1 completed task, 16 points earned and a streak of 5**. These are the displayed session/record counters, not a claim that the room contains only one task.
+## Verified training results
 
-## Learning scope
+| Measure | Result |
+| --- | --- |
+| Components placed | 7/7 |
+| Hardware knowledge questions | 4/4 progressed to evidence recovery |
+| System startup | Successful |
+| Evidence recovery | Confirmed by simulator |
+| Analyst handover | In-lab email sent |
+| Completion screen | Room completed, 1 task, 16 points, streak 5 |
 
-The official room introduces core computer components and how they cooperate, then explains the boot process through guided interactive exercises.
+## Activities and learning
+- Reviewed the case briefing and assembled the seven required components.
+- Observed firmware startup, startup checks, operating-system location on SSD, loading into RAM and desktop access.
+- Reviewed the functions of the CPU, GPU, PSU and motherboard through four knowledge questions.
+- Recovered the simulated forensic report and submitted the evidence to the senior analyst within the lab.
 
-- Hardware roles: processor, memory, persistent storage, motherboard and power supply.
-- Startup sequence: power → firmware (UEFI/BIOS) → POST → boot device → bootloader → operating system.
-- Security relevance: understanding hardware and startup dependencies provides a foundation for secure boot, endpoint troubleshooting and firmware integrity.
-
-## Concept diagram
-
+## Workflow
 ```text
-Power on → Firmware → POST → Boot device → Bootloader → OS
+Case review -> Component selection -> Assembly -> Boot
+    -> Knowledge verification -> Evidence recovery -> Handover
 ```
 
-## Portfolio / CV entry
+## Security relevance
+Hardware and boot dependencies provide a foundation for endpoint troubleshooting, firmware integrity and digital evidence handling. The fictional case report describes remote access via a compromised VPN. That is scenario-provided information, not an independently verified attribution or real-world incident.
 
-Completed TryHackMe's Inside a Computer System room, reinforcing hardware fundamentals and system startup concepts relevant to IT infrastructure and endpoint security.
+## CV entry
+Completed TryHackMe's Inside a Computer (Cold Boot) simulation, reconstructing a seven-component workstation, verifying the startup sequence, answering four hardware knowledge questions and completing a simulated forensic evidence handover.
 
 ## Evidence and limitations
-
-The completion screen is the only supplied evidence for this room. Topic coverage is summarised from the official syllabus; individual exercise answers, flags and hardware configuration results were not supplied. No independent security assessment or production configuration change is claimed. The screenshot is retained separately in the private report archive.
+Eleven supplied screenshots document the briefing, assembly progress, boot, knowledge questions, recovered report, simulated handover and earlier room completion. The completion dashboard displays one task and 16 points; these are the displayed counters. The bilingual PDF with screenshots is retained privately. Quiz answers and the challenge flag are omitted from this public summary. No real forensic acquisition, production changes or live incident investigation are claimed. Real evidence should be preserved under authorised procedures before powering on a device.
 
 [Official room](https://tryhackme.com/room/insideacomputer) · [Portfolio home](https://zmezmammar.github.io/)
